@@ -2,7 +2,7 @@
 
 # Lungisani Mnyandu
 
-### Information Systems Graduate · AI & Cloud Engineer · Full-Stack Developer
+### Information Systems & Technology Graduate · AI & Cloud Engineer · Full-Stack Developer
 
 **I build AI-powered, cloud-native systems that ship, then go back and test my own work.**
 
