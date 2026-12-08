@@ -150,15 +150,6 @@ Duplicate-detection backend using SHA-256 hashing, with a Chart.js analytics das
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sani-myandu-tech&show_icons=true&theme=default&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sani-myandu-tech&layout=compact&theme=default&hide_border=true)
-
-</div>
-
 ---
 
 <div align="center">
