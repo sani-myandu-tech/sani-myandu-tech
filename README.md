@@ -62,17 +62,29 @@ Android smart-waste-bin monitoring app: real-time device data over MQTT, NFC bin
 
 ---
 
-## GitHub Activity (live)
+
+## GitHub Activity
 
 <div align="center">
 
-<img height="165" alt="GitHub streak: total contributions, current and longest streak" src="https://streak-stats.demolab.com/?user=sani-myandu-tech&theme=dark&hide_border=true" />
-<img height="165" alt="GitHub stats: commits, pull requests, issues, repositories" src="https://github-readme-stats.vercel.app/api?username=sani-myandu-tech&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true" />
-<img height="165" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sani-myandu-tech&layout=compact&theme=dark&hide_border=true&langs_count=8" />
+<img src="https://raw.githubusercontent.com/sani-myandu-tech/sani-myandu-tech/main/profile/stats.svg"
+     height="165"
+     alt="GitHub Statistics" />
 
-<img alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=sani-myandu-tech&theme=react-dark&hide_border=true" />
+<img src="https://raw.githubusercontent.com/sani-myandu-tech/sani-myandu-tech/main/profile/top-langs.svg"
+     height="165"
+     alt="Most Used Languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com/?user=sani-myandu-tech&theme=dark&hide_border=true"
+     height="165"
+     alt="GitHub Contribution Streak" />
 
 </div>
+
+<!-- BEGIN ACTIVITY-GRAPH -->
+<!-- END ACTIVITY-GRAPH -->
 
 ---
 
