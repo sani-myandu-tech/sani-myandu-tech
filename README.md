@@ -62,6 +62,20 @@ Android smart-waste-bin monitoring app: real-time device data over MQTT, NFC bin
 
 ---
 
+## GitHub Activity (live)
+
+<div align="center">
+
+<img height="165" alt="GitHub streak: total contributions, current and longest streak" src="https://streak-stats.demolab.com/?user=sani-myandu-tech&theme=dark&hide_border=true" />
+<img height="165" alt="GitHub stats: commits, pull requests, issues, repositories" src="https://github-readme-stats.vercel.app/api?username=sani-myandu-tech&show_icons=true&theme=dark&hide_border=true&include_all_commits=true&count_private=true" />
+<img height="165" alt="Most used languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sani-myandu-tech&layout=compact&theme=dark&hide_border=true&langs_count=8" />
+
+<img alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=sani-myandu-tech&theme=react-dark&hide_border=true" />
+
+</div>
+
+---
+
 ## How I Work
 
 - **I check my own work after it "works."** I ran a security audit on CampusConnect, found hardcoded credentials and removed them. On Café101, I scrubbed a database login out of the repository before making it public.
