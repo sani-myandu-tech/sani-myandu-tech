@@ -66,15 +66,6 @@ Android smart-waste-bin monitoring app: real-time device data over MQTT, NFC bin
 ## GitHub Activity
 
 <div align="center">
-
-<img src="https://raw.githubusercontent.com/sani-myandu-tech/sani-myandu-tech/main/profile/stats.svg"
-     height="165"
-     alt="GitHub Statistics" />
-
-<img src="https://raw.githubusercontent.com/sani-myandu-tech/sani-myandu-tech/main/profile/top-langs.svg"
-     height="165"
-     alt="Most Used Languages" />
-
 <br/>
 
 <img src="https://streak-stats.demolab.com/?user=sani-myandu-tech&theme=dark&hide_border=true"
@@ -82,15 +73,6 @@ Android smart-waste-bin monitoring app: real-time device data over MQTT, NFC bin
      alt="GitHub Contribution Streak" />
 
 </div>
-
-<!-- BEGIN ACTIVITY-GRAPH -->
-<picture>
-  <source media="(max-width: 767px)" srcset="activity-graph-mobile.svg">
-  <img src="activity-graph.svg" alt="Activity Graph" width="100%">
-</picture>
-<!-- END ACTIVITY-GRAPH -->
-
----
 
 ## How I Work
 
