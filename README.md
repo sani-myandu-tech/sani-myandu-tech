@@ -28,7 +28,7 @@
 
 </div>
 
-**Roles I'm looking for:** Graduate / Junior Software Engineer (C#/.NET, Python, Node.js) · AI Engineer (LLM apps, prompt engineering) · Cloud Engineer (Azure, OCI, GCP) · Technology Consultant (IT strategy, digital transformation, business analysis, cloud solutions, AI consulting)
+**Roles I'm looking for:** **Graduate / Junior Software Engineer** (C#/.NET, Python, Node.js) · **AI Engineer** (LLM apps, prompt engineering) · **Cloud Engineer** (Azure, OCI, GCP) · **Technology Consultant** (IT strategy, digital transformation, business analysis, cloud solutions, AI consulting)
 
 **Experience:** Prompt Engineering Intern, Future Interns (Jun–Jul 2026), with a Letter of Recommendation
 
