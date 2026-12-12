@@ -62,6 +62,16 @@ Android smart-waste-bin monitoring app: real-time device data over MQTT, NFC bin
 
 ---
 
+## Explore by Area
+
+| Area | Repositories |
+|:---|:---|
+| **Web & desktop apps** | [Café101 website](https://github.com/sani-myandu-tech/Cafe101-Ordering-Website) · [CampusConnect](https://github.com/sani-myandu-tech/CampusConnect) · [Café101 POS](https://github.com/sani-myandu-tech/Cafe101-Order-Management-System) |
+| **AI & machine learning** | [JobTracker Pro](https://github.com/sani-myandu-tech/JobTrackerPro) · [Sales forecasting](https://github.com/sani-myandu-tech/FUTURE_ML_01) · [Ticket classification](https://github.com/sani-myandu-tech/FUTURE_ML_02) · [Résumé screening](https://github.com/sani-myandu-tech/FUTURE_ML_03) |
+| **Learning & practice** | [AI-103 study guide](https://github.com/sani-myandu-tech/AI-103-Exam-Guide) · [Prompt engineering samples](https://github.com/sani-myandu-tech/FUTURE_PE_03) · [Cloud & application projects](https://github.com/sani-myandu-tech?tab=repositories) |
+
+---
+
 
 ## GitHub Activity
 
