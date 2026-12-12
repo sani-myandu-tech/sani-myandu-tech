@@ -122,7 +122,7 @@ Retrieval-augmented generation (embeddings, vector search, evaluation) · AI age
 <div align="center">
 
 ### Let's talk
-Hiring for a graduate software, AI or cloud role? I'd love to hear from you.
+Hiring for a graduate software, AI, cloud role or Tech Consultant? I'd love to hear from you.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-lungisani--mnyandu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lungisani-mnyandu)
 
