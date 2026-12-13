@@ -12,7 +12,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/sani-myandu-tech)
 [![Email](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:lungisanimnyandu485@gmail.com)
 
-📍 Durban, South Africa · Open to remote, hybrid and relocation (Johannesburg / Cape Town) · English · isiZulu
+📍 Durban, South Africa · Open to remote, hybrid and relocation · English · isiZulu
 
 </div>
 
